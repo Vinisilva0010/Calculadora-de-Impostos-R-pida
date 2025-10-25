@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis Calculadora de Impostos Rápida",
+  "description": "A fast, user-friendly web application for small business owners and accountants to quickly simulate and view breakdowns of common Brazilian taxes (Simples Nacional, IRPJ, ISS, ICMS) locally in the browser.",
+  "requestFramePermissions": []
+}
